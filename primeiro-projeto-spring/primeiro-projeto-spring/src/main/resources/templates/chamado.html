@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Chamado</title>
+</head>
+<body>
+
+<h1> Lista de chamados academicos </h1>
+
+<nav>
+    <a href="/">inicio</a>
+    <a href="/chamado">Lista de chamado</a>
+    <a href="/sobre">sobre</a>
+</nav>
+
+
+<br>
+
+<table border="1">
+
+    <thead>
+        <th> ID</th>
+        <th>Titulo</th>
+        <th>Descricao</th>
+        <th>categoria</th>
+        <th>status</th>
+    </thead>
+
+    <tbody>
+    <tr th:each="chamado: ${chamados}">
+        <td th:text="${chamado.id}">id</td>
+        <td th:text="${chamado.titulo}">titulo</td>
+        <td th:text="${chamado.descricao}">descricao</td>
+        <td th:text="${chamado.categoria}">categoria</td>
+        <td th:text="${chamado.status}">status</td>
+    </tr>
+    </tbody>
+
+</table>
+
+
+
+</body>
+</html>
